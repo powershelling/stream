@@ -1,0 +1,14 @@
+
+version: "3.8"
+services:
+  sosplay-proxy:
+    build: .
+    container_name: sosplay-proxy
+    ports:
+      - "5055:5000"
+    restart: unless-stopped
+    extra_hosts:
+      - "sosplay.net:104.21.17.158"
+      - "thirstyhike.net:172.67.173.188"
+      - "articulatebreak.net:104.21.17.158"
+      - "hoca6.com:104.21.17.158"
